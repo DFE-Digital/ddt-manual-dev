@@ -1,0 +1,58 @@
+<section aria-label="Service information" class="govuk-service-navigation {% if path == '/' %}govuk-service-navigation--inverse{% endif %}" data-module="govuk-service-navigation">
+  <div class="govuk-width-container">
+    <div class="govuk-service-navigation__container">
+      <span class="govuk-service-navigation__service-name govuk-!-padding-bottom-0">
+        <a href="/" class="govuk-service-navigation__link">
+          Digital, Data, and Technology
+        </a>
+      </span>
+      <nav aria-label="Menu" class="govuk-service-navigation__wrapper" style="width: 100%;">
+        <button type="button" class="govuk-service-navigation__toggle govuk-js-service-navigation-toggle" aria-controls="navigation" hidden>
+          Menu
+        </button>
+        <ul class="govuk-service-navigation__list" id="navigation">
+          <li class="govuk-service-navigation__item {% if path == '/' %}govuk-service-navigation__item--active{% endif %}">
+            <a class="govuk-service-navigation__link" href="/" {% if path == '/' %}aria-current="true"{% endif %}>
+              {% if path == '/' %}<strong class="govuk-service-navigation__active-fallback">Home</strong>{% else %}Home{% endif %}
+            </a>
+          </li>
+          <li class="govuk-service-navigation__item {% if path == '/get-started' %}govuk-service-navigation__item--active{% endif %}">
+            <a class="govuk-service-navigation__link" href="/get-started" {% if path == '/get-started' %}aria-current="true"{% endif %}>
+              {% if path == '/get-started' %}<strong class="govuk-service-navigation__active-fallback">Get started</strong>{% else %}Get started{% endif %}
+            </a>
+          </li>
+          <li class="govuk-service-navigation__item {% if path == '/standards-and-principles' %}govuk-service-navigation__item--active{% endif %}"> 
+            <a class="govuk-service-navigation__link" href="/standards-and-principles" {% if path == '/standards-and-principles' %}aria-current="true"{% endif %}>
+              {% if path == '/standards-and-principles' %}<strong class="govuk-service-navigation__active-fallback">Standards and principles</strong>{% else %}Standards and principles{% endif %}
+            </a>
+          </li>
+          <li class="govuk-service-navigation__item {% if path == '/guidance' %}govuk-service-navigation__item--active{% endif %}"> 
+            <a class="govuk-service-navigation__link" href="/guidance" {% if path == '/guidance' %}aria-current="true"{% endif %}>
+              {% if path == '/guidance' %}<strong class="govuk-service-navigation__active-fallback">Guidance</strong>{% else %}Guidance{% endif %}
+            </a>
+          </li>
+           <li class="govuk-service-navigation__item {% if path == '/delivering-services' %}govuk-service-navigation__item--active{% endif %}">
+            <a class="govuk-service-navigation__link" href="/delivering-services" {% if path == '/delivering-services' %}aria-current="true"{% endif %}>
+              {% if path == '/delivering-services' %}<strong class="govuk-service-navigation__active-fallback">Delivering services</strong>{% else %}Delivering services{% endif %}
+            </a>
+          </li>
+           <li class="govuk-service-navigation__item {% if path == '/running-services' %}govuk-service-navigation__item--active{% endif %}">
+            <a class="govuk-service-navigation__link" href="/running-services" {% if path == '/delivering-services' %}aria-current="true"{% endif %}>
+              {% if path == '/delivering-services' %}<strong class="govuk-service-navigation__active-fallback">Running services</strong>{% else %}Running services{% endif %}
+            </a>
+          </li>
+          <li class="govuk-service-navigation__item {% if path == '/professions' %}govuk-service-navigation__item--active{% endif %}">  
+            <a class="govuk-service-navigation__link" href="/professions" {% if path == '/professions' %}aria-current="true"{% endif %}>
+              {% if path == '/professions' %}<strong class="govuk-service-navigation__active-fallback">Professions</strong>{% else %}Professions{% endif %}
+            </a>
+          </li>
+          <li class="govuk-service-navigation__item {% if path == '/our-work' %}govuk-service-navigation__item--active{% endif %}">     
+            <a class="govuk-service-navigation__link" href="/our-work" {% if path == '/our-work' %}aria-current="true"{% endif %}>
+              {% if path == '/our-work' %}<strong class="govuk-service-navigation__active-fallback">Our work</strong>{% else %}Our work{% endif %}
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</section>

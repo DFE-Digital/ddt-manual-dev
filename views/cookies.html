@@ -1,0 +1,117 @@
+{% extends "layouts/layout.html" %} {% block content %}
+<div class="govuk-width-container">
+    <main class="govuk-main-wrapper">
+        <div class="govuk-grid-row">
+            <div class="govuk-grid-column-two-thirds">
+                <h1 class="govuk-heading-xl">{{ pageTitle }}</h1>
+
+                <p class="govuk-body">
+                    Cookies are files saved on your phone, tablet or computer when you visit a website.
+                </p>
+
+                <h2 class="govuk-heading-l">How we use cookies</h2>
+                <p class="govuk-body">This service uses cookies to:</p>
+                <ul class="govuk-list govuk-list--bullet">
+                    <li>remember your cookie preferences</li>
+                    <li>measure how you use the service so we can improve it</li>
+                </ul>
+
+                <h2 class="govuk-heading-l">Essential cookies</h2>
+                <p class="govuk-body">
+                    These cookies enable the service to function properly. They do not store any personal information.
+                </p>
+
+                <table class="govuk-table">
+                    <thead class="govuk-table__head">
+                        <tr class="govuk-table__row">
+                            <th scope="col" class="govuk-table__header">Name</th>
+                            <th scope="col" class="govuk-table__header">Purpose</th>
+                            <th scope="col" class="govuk-table__header">Expires</th>
+                        </tr>
+                    </thead>
+                    <tbody class="govuk-table__body">
+                        <tr class="govuk-table__row">
+                            <td class="govuk-table__cell">cookie-consent</td>
+                            <td class="govuk-table__cell">
+                                Remembers your cookie preferences
+                            </td>
+                            <td class="govuk-table__cell">1 year</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 class="govuk-heading-l">Analytics cookies</h2>
+                <p class="govuk-body">
+                    We use Google Analytics to measure how you use the service so we can improve it based on user needs. We do not allow Google to use or share the data about how you use this service.
+                </p>
+
+                <table class="govuk-table">
+                    <thead class="govuk-table__head">
+                        <tr class="govuk-table__row">
+                            <th scope="col" class="govuk-table__header">Name</th>
+                            <th scope="col" class="govuk-table__header">Purpose</th>
+                            <th scope="col" class="govuk-table__header">Expires</th>
+                        </tr>
+                    </thead>
+                    <tbody class="govuk-table__body">
+                        <tr class="govuk-table__row">
+                            <td class="govuk-table__cell">_ga</td>
+                            <td class="govuk-table__cell">
+                                Helps us count how many people visit the service by tracking if you've visited before
+                            </td>
+                            <td class="govuk-table__cell">2 years</td>
+                        </tr>
+                        <tr class="govuk-table__row">
+                            <td class="govuk-table__cell">_gid</td>
+                            <td class="govuk-table__cell">
+                                Helps us count how many people visit the service by tracking if you've visited before
+                            </td>
+                            <td class="govuk-table__cell">24 hours</td>
+                        </tr>
+                        <tr class="govuk-table__row">
+                            <td class="govuk-table__cell">_gat</td>
+                            <td class="govuk-table__cell">
+                                Used to manage the rate at which page view requests are made
+                            </td>
+                            <td class="govuk-table__cell">10 minutes</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 class="govuk-heading-l">Change your cookie settings</h2>
+                <p class="govuk-body">
+                    You can change your cookie preferences at any time.
+                </p>
+
+                <form method="post" action="/cookies">
+                    <div class="govuk-form-group">
+                        <fieldset class="govuk-fieldset">
+                            <legend class="govuk-fieldset__legend govuk-fieldset__legend--m">
+                                Do you want to accept analytics cookies?
+                            </legend>
+                            <div class="govuk-radios" data-module="govuk-radios">
+                                <div class="govuk-radios__item">
+                                    <input class="govuk-radios__input" id="cookieConsent-accepted" name="cookieConsent" type="radio" value="accepted" {% if currentConsent == 'accepted' %}checked{% endif %}>
+                                    <label class="govuk-label govuk-radios__label" for="cookieConsent-accepted">
+                      Yes, accept analytics cookies
+                    </label>
+                                </div>
+                                <div class="govuk-radios__item">
+                                    <input class="govuk-radios__input" id="cookieConsent-rejected" name="cookieConsent" type="radio" value="rejected" {% if currentConsent == 'rejected' %}checked{% endif %}>
+                                    <label class="govuk-label govuk-radios__label" for="cookieConsent-rejected">
+                      No, reject analytics cookies
+                    </label>
+                                </div>
+                            </div>
+                        </fieldset>
+                    </div>
+
+                    <button type="submit" class="govuk-button" data-module="govuk-button">
+              Save cookie preferences
+            </button>
+                </form>
+            </div>
+        </div>
+    </main>
+</div>
+{% endblock %}

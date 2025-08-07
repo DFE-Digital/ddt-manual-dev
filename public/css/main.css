@@ -1,0 +1,63 @@
+/* DfE Design System Typography - Inter typeface */
+
+@import url('https://rsms.me/inter/inter.css');
+@import url('./_header.css');
+
+/* Custom styles for Service Manual */
+
+
+/* Typography - Inter typeface for education.gov.uk */
+
+* {
+    font-family: 'Inter', sans-serif !important;
+}
+
+.govuk-width-container {
+    max-width: 1200px;
+}
+
+
+/* masthead */
+
+.homepage-header {
+    background-color: #1d70b8;
+    color: #ffffff;
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+}
+
+.homepage-header__title-container {
+    margin-bottom: 2rem;
+}
+
+.homepage-header__title {
+    margin: 0;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 30px;
+}
+
+.homepage-header__intro {
+    color: #ffffff;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    margin-bottom: 2rem;
+}
+
+.homepage-inverse-header__intro--bold {
+    font-weight: 700;
+}
+
+.homepage-header__search {
+    max-width: 100%;
+}
+
+.homepage-header .govuk-button {
+    margin-bottom: 0;
+}
+
+.govuk-template--rebranded .govuk-service-navigation__service-name {
+    padding-bottom: 0;
+}

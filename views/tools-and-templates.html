@@ -1,0 +1,124 @@
+{% extends "layouts/layout.html" %}
+
+{% block content %}
+<div class="govuk-width-container">
+  <main class="govuk-main-wrapper">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h1 class="govuk-heading-xl">{{ pageTitle }}</h1>
+        
+        <p class="govuk-body-l">
+          Tools and templates to help you design consistent, accessible, user-centred products and services in the Department for Education.
+        </p>
+
+        <h2 class="govuk-heading-l">Design Tools</h2>
+        
+        <div class="govuk-grid-row">
+          <div class="govuk-grid-column-one-half">
+            <div class="govuk-card govuk-card--contained">
+              <div class="govuk-card__content">
+                <h3 class="govuk-heading-m">
+                  <a href="#" class="govuk-link">Design System Components</a>
+                </h3>
+                <p class="govuk-body">
+                  Reusable components and patterns for building consistent user interfaces.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="govuk-grid-column-one-half">
+            <div class="govuk-card govuk-card--contained">
+              <div class="govuk-card__content">
+                <h3 class="govuk-heading-m">
+                  <a href="#" class="govuk-link">Typography Guidelines</a>
+                </h3>
+                <p class="govuk-body">
+                  Typography standards and guidance for DfE digital services.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="govuk-heading-l">Templates</h2>
+        
+        <div class="govuk-grid-row">
+          <div class="govuk-grid-column-one-half">
+            <div class="govuk-card govuk-card--contained">
+              <div class="govuk-card__content">
+                <h3 class="govuk-heading-m">
+                  <a href="#" class="govuk-link">Service Assessment Templates</a>
+                </h3>
+                <p class="govuk-body">
+                  Templates and guidance for service assessments.
+                </p>
+              </div>
+            </div>
+          </div>
+          
+          <div class="govuk-grid-column-one-half">
+            <div class="govuk-card govuk-card--contained">
+              <div class="govuk-card__content">
+                <h3 class="govuk-heading-m">
+                  <a href="#" class="govuk-link">Accessibility Templates</a>
+                </h3>
+                <p class="govuk-body">
+                  Templates for accessibility statements and testing.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h2 class="govuk-heading-l">Resources</h2>
+        
+        <ul class="govuk-list govuk-list--bullet">
+          <li>
+            <a href="https://design.education.gov.uk" class="govuk-link" rel="noopener noreferrer">
+              DfE Design Manual
+            </a>
+          </li>
+          <li>
+            <a href="https://design-system.service.gov.uk" class="govuk-link" rel="noopener noreferrer">
+              GOV.UK Design System
+            </a>
+          </li>
+          <li>
+            <a href="/typography" class="govuk-link">
+              Typography Examples
+            </a>
+          </li>
+        </ul>
+
+        <div class="govuk-inset-text">
+          <p class="govuk-body">
+            These tools and templates are designed to help you follow the 
+            <a href="https://design.education.gov.uk" class="govuk-link" rel="noopener noreferrer">
+              DfE Design Manual
+            </a> 
+            and ensure consistency across all DfE digital services.
+          </p>
+        </div>
+      </div>
+      
+      <div class="govuk-grid-column-one-third">
+        <aside class="govuk-aside">
+          <h2 class="govuk-heading-m">Quick Links</h2>
+          <ul class="govuk-list">
+            <li>
+              <a href="/" class="govuk-link">Home</a>
+            </li>
+            <li>
+              <a href="/typography" class="govuk-link">Typography</a>
+            </li>
+            <li>
+              <a href="/cookies" class="govuk-link">Cookies</a>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </main>
+</div>
+{% endblock %} 

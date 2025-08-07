@@ -1,0 +1,35 @@
+{% extends "layouts/layout.html" %}
+
+{% set path = '/' %}
+{% set title = 'Digital, Data, and Technology' %}
+{% set description = 'Plan, design, build and run good services in the Department for Education.' %}
+
+{% block beforeContent %}
+  <div class="homepage-header">
+    <div class="govuk-width-container">
+      <h1 class="homepage-header__title">{{ title }}</h1>
+      <p class="homepage-header__intro">{{ description }}</p>
+     <a href="/get-started" role="button" draggable="false" class="govuk-button govuk-button--start govuk-button--inverse" data-module="govuk-button">
+  Get started
+  <svg class="govuk-button__start-icon" xmlns="http://www.w3.org/2000/svg" width="17.5" height="19" viewBox="0 0 33 40" aria-hidden="true" focusable="false">
+    <path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z" />
+  </svg>
+</a>
+    </div>
+  </div>
+{% endblock %}
+
+{% block content %}
+<div class="govuk-width-container">
+  <main class="govuk-main-wrapper">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h1 class="govuk-heading-xl"></h1>
+        
+        
+    
+      </div>
+    </div>
+  </main>
+</div>
+{% endblock %} 

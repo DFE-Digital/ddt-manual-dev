@@ -1,0 +1,30 @@
+{% extends "layouts/layout.html" %}
+
+{% block content %}
+<div class="govuk-width-container">
+  <main class="govuk-main-wrapper">
+    <div class="govuk-grid-row">
+      <div class="govuk-grid-column-two-thirds">
+        <h1 class="govuk-heading-xl">{{ title }}</h1>
+        
+        <p class="govuk-body">Sorry, there is a problem with the service.</p>
+        
+        <p class="govuk-body">Try again later.</p>
+        
+        {% if error and error.stack %}
+        <details class="govuk-details">
+          <summary class="govuk-details__summary">
+            <span class="govuk-details__summary-text">Error details</span>
+          </summary>
+          <div class="govuk-details__text">
+            <pre class="govuk-body">{{ error.stack }}</pre>
+          </div>
+        </details>
+        {% endif %}
+        
+        <a href="/" class="govuk-button" data-module="govuk-button">Go to homepage</a>
+      </div>
+    </div>
+  </main>
+</div>
+{% endblock %} 

@@ -1,0 +1,45 @@
+{
+    "name": "service-manual",
+    "version": "1.0.0",
+    "description": "A Node.js application using GOV.UK Design System",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "dev": "nodemon app.js",
+        "test": "jest",
+        "sitemap": "node scripts/generate-sitemap.js",
+        "lint": "node scripts/lint.js",
+        "accessibility": "node scripts/accessibility.js",
+        "links": "node scripts/validate-links.js",
+        "check": "npm run lint && npm run accessibility && npm run links"
+    },
+    "dependencies": {
+        "compression": "^1.7.4",
+        "cookie-parser": "^1.4.6",
+        "dotenv": "^17.2.1",
+        "express": "^4.18.2",
+        "express-nunjucks": "^2.2.3",
+        "govuk-frontend": "^5.11.1",
+        "helmet": "^7.1.0",
+        "nunjucks": "^3.2.4",
+        "path": "^0.12.7"
+    },
+    "devDependencies": {
+        "axe-core": "^4.10.3",
+        "cheerio": "^1.1.2",
+        "jest": "^29.7.0",
+        "nodemon": "^3.0.2",
+        "sitemap": "^7.1.2"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "keywords": [
+        "govuk",
+        "design-system",
+        "express",
+        "nodejs"
+    ],
+    "author": "",
+    "license": "MIT"
+}
